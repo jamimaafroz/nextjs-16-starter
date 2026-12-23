@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Brand palette. Rebrand a project by editing only this file. */
+@theme {
+  --color-ink: #030712;
+  --color-cream: #e8d6cb;
+  --color-dusty-red: #ad6a6c;
+  --color-deep-plum: #5d2e46;
+  --color-soft-rose: #d0ada7;
+  --color-lavender: #b58db6;
+  --color-terracotta: #9b563f;
+}
+
+/* Semantic tokens: use these in components (bg-primary, text-accent, ...). */
+@theme inline {
+  --color-background: var(--color-ink);
+  --color-foreground: var(--color-cream);
+  --color-primary: var(--color-lavender);
+  --color-accent: var(--color-dusty-red);
+  --color-muted: var(--color-soft-rose);
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+html,
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
